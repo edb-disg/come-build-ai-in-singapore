@@ -1812,7 +1812,7 @@ window.DASHBOARD_DATA = {
   {
    "name": "Groq",
    "type": "AI compute & chips",
-   "careers_url": "https://groq.com/careers",
+   "careers_url": "https://jobs.gem.com/groq",
    "segment": "AI inference chips",
    "hq": "Mountain View",
    "singapore_office": false,
@@ -2122,7 +2122,7 @@ window.DASHBOARD_DATA = {
   {
    "name": "Manus AI",
    "type": "AI agents & search",
-   "careers_url": "https://careers.manus.im/en",
+   "careers_url": "https://www.metacareers.com/jobs?q=Manus",
    "segment": "AI agents",
    "hq": "Singapore",
    "singapore_office": true,
@@ -2132,49 +2132,49 @@ window.DASHBOARD_DATA = {
      "title": "Senior Site Reliability Engineer (SRE)",
      "location": "Singapore",
      "cat": "Infrastructure & Security",
-     "url": "https://manus.im/careers"
+     "url": "https://www.metacareers.com/jobs?q=Manus"
     },
     {
      "title": "Database Engineer (DBA)",
      "location": "Singapore",
      "cat": "Infrastructure & Security",
-     "url": "https://manus.im/careers"
+     "url": "https://www.metacareers.com/jobs?q=Manus"
     },
     {
      "title": "Agent Engineer",
      "location": "Singapore",
      "cat": "Applied AI & Deployment",
-     "url": "https://manus.im/careers"
+     "url": "https://www.metacareers.com/jobs?q=Manus"
     },
     {
      "title": "AIGC Algorithm Engineer",
      "location": "Singapore",
      "cat": "Machine Learning & Data",
-     "url": "https://manus.im/careers"
+     "url": "https://www.metacareers.com/jobs?q=Manus"
     },
     {
      "title": "Frontend Engineer",
      "location": "Singapore",
      "cat": "Software & Hardware Engineering",
-     "url": "https://manus.im/careers"
+     "url": "https://www.metacareers.com/jobs?q=Manus"
     },
     {
      "title": "Backend Engineer (Golang)",
      "location": "Singapore",
      "cat": "Software & Hardware Engineering",
-     "url": "https://manus.im/careers"
+     "url": "https://www.metacareers.com/jobs?q=Manus"
     },
     {
      "title": "Backend Lead",
      "location": "Singapore",
      "cat": "Software & Hardware Engineering",
-     "url": "https://manus.im/careers"
+     "url": "https://www.metacareers.com/jobs?q=Manus"
     },
     {
      "title": "Test Engineer",
      "location": "Singapore",
      "cat": "Software & Hardware Engineering",
-     "url": "https://manus.im/careers"
+     "url": "https://www.metacareers.com/jobs?q=Manus"
     }
    ]
   },
@@ -2371,7 +2371,7 @@ window.DASHBOARD_DATA = {
   },
   {
    "name": "MiroMind",
-   "careers_url": "https://www.miromind.ai/career",
+   "careers_url": "https://www.linkedin.com/company/miromind-ai/jobs/",
    "segment": "Foundation model lab",
    "hq": "Singapore",
    "singapore_office": true,
@@ -2382,37 +2382,37 @@ window.DASHBOARD_DATA = {
      "title": "Full-Stack Engineer (AI Core Team)",
      "location": "Singapore",
      "cat": "Software & Hardware Engineering",
-     "url": "https://www.miromind.ai/career"
+     "url": "https://www.linkedin.com/company/miromind-ai/jobs/"
     },
     {
      "title": "DevOps Engineer",
      "location": "Singapore",
      "cat": "Infrastructure & Security",
-     "url": "https://www.miromind.ai/career"
+     "url": "https://www.linkedin.com/company/miromind-ai/jobs/"
     },
     {
      "title": "Data Engineer (AGI-Oriented R&D)",
      "location": "Singapore",
      "cat": "Machine Learning & Data",
-     "url": "https://www.miromind.ai/career"
+     "url": "https://www.linkedin.com/company/miromind-ai/jobs/"
     },
     {
      "title": "Foundational Model System Researcher",
      "location": "Singapore",
      "cat": "Research",
-     "url": "https://www.miromind.ai/career"
+     "url": "https://www.linkedin.com/company/miromind-ai/jobs/"
     },
     {
      "title": "Foundational Model Research Engineer",
      "location": "Singapore",
      "cat": "Research",
-     "url": "https://www.miromind.ai/career"
+     "url": "https://www.linkedin.com/company/miromind-ai/jobs/"
     },
     {
      "title": "Foundational Model Researcher",
      "location": "Singapore",
      "cat": "Research",
-     "url": "https://www.miromind.ai/career"
+     "url": "https://www.linkedin.com/company/miromind-ai/jobs/"
     }
    ]
   },
