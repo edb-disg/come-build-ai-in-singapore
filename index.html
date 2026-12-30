@@ -308,12 +308,12 @@ footer p{margin:0}
 
   // Home: company list with a company type filter
   function renderCos(){ var sel=$("hctype").value;
-    var list=C.filter(function(c){return (vis(c).length||!c.roles.length)&&(sel==="all"||c.type===sel)}).sort(byName);
-    var none=list.filter(function(c){return !c.roles.length}).length;
-    $("co-n").textContent=list.length+" compan"+(list.length===1?"y":"ies")+(sel==="all"?", A to Z":" in "+sel)+(none?" ("+none+" with no open roles now)":"");
+    var list=C.filter(function(c){return (sel==="all"||c.type===sel)}).sort(byName);
+    var none=list.filter(function(c){return !vis(c).length}).length;
+    $("co-n").textContent=list.length+" compan"+(list.length===1?"y":"ies")+(sel==="all"?", A to Z":" in "+sel)+(none?" ("+none+" with no "+(state.nt?"open":"technical")+" roles listed now)":"");
     $("cos").innerHTML='<div class="cogrid">'+list.map(function(c){
-      return c.roles.length?'<a href="'+esc(c.careers_url)+'" target="_blank" rel="noopener"><span>'+esc(c.name)+'</span></a>'
-        :'<a class="none" href="'+esc(c.careers_url)+'" target="_blank" rel="noopener"><span class="nm">'+esc(c.name)+'<span class="nr">No open roles now</span></span></a>';
+      return vis(c).length?'<a href="'+esc(c.careers_url)+'" target="_blank" rel="noopener"><span>'+esc(c.name)+'</span></a>'
+        :'<a class="none" href="'+esc(c.careers_url)+'" target="_blank" rel="noopener"><span class="nm">'+esc(c.name)+'<span class="nr">'+(c.roles.length?"No technical roles now":c.stale?"Roles not confirmed":"No open roles now")+'</span></span></a>';
     }).join("")+'</div>';
   }
   $("hctype").addEventListener("change",renderCos);

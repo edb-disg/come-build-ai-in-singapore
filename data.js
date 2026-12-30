@@ -2,8 +2,25 @@
 window.DASHBOARD_DATA = {
  "as_of": "30 Dec 2026",
  "next_refresh": "Mon 4 Jan 2027",
- "rule": "Roles open to people based in Singapore are listed first. Where a company has none, its remote roles are listed instead. Companies stay listed when they have no open roles, with an empty roles list; the page marks them \"No open roles now\". as_of is the date of the latest update.",
+ "rule": "Roles open to people based in Singapore are listed first. Where a company has none, its remote roles are listed instead. Never remove a company from this file: if its careers page shows no qualifying roles, keep it with an empty roles list (the page shows \"No open roles now\"). If the page cannot be read, keep its current roles and set stale to true (with an empty list the page shows \"Roles not confirmed\"). as_of is the date of the latest update.",
  "companies": [
+  {
+   "name": "&Truth",
+   "type": "AI for finance & security",
+   "careers_url": "https://andtruth.com/careers/",
+   "segment": "AI-assisted formal verification of code",
+   "hq": "Palo Alto (international HQ Singapore)",
+   "singapore_office": true,
+   "roles": [
+    {
+     "title": "Excited to join our mission? Tell us more.",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.ashbyhq.com/andtruth/163588d2-05f9-4f90-aefe-c8c5778e3a40"
+    }
+   ],
+   "verified": "2026-12-20"
+  },
   {
    "name": "ADVANCE.AI",
    "type": "AI for finance & security",
@@ -63,6 +80,23 @@ window.DASHBOARD_DATA = {
      "title": "Lead Data Scientist/Machine Learning Engineer (Singapore based)",
      "location": "Singapore",
      "cat": "Machine Learning & Data"
+    }
+   ]
+  },
+  {
+   "name": "AI Rudder",
+   "type": "Voice AI",
+   "careers_url": "https://airudder.com/careers/open-roles/",
+   "segment": "Voice AI agents",
+   "hq": "Singapore",
+   "singapore_office": true,
+   "verified": "2026-12-30",
+   "roles": [
+    {
+     "title": "Product Delivery - Singapore",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://airudder.jobs.feishu.cn/fulltime/position/7721579300475275583/detail"
     }
    ]
   },
@@ -1934,6 +1968,16 @@ window.DASHBOARD_DATA = {
    "roles": []
   },
   {
+   "name": "Bifrost AI",
+   "type": "AI for science, health & industry",
+   "careers_url": "https://jobs.ashbyhq.com/bifrost",
+   "segment": "Synthetic data for perception",
+   "hq": "Singapore",
+   "singapore_office": true,
+   "stale": true,
+   "roles": []
+  },
+  {
    "name": "Binance",
    "type": "AI for finance & security",
    "careers_url": "https://www.binance.com/en/careers",
@@ -2304,6 +2348,35 @@ window.DASHBOARD_DATA = {
    "stale": true
   },
   {
+   "name": "ChemLex",
+   "careers_url": "https://www.chemlex.com/jobs.html",
+   "segment": "AI for science (self-driving lab)",
+   "hq": "Singapore",
+   "singapore_office": true,
+   "type": "AI for science, health & industry",
+   "verified": "2026-12-30",
+   "roles": [
+    {
+     "title": "Electrical Engineer",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://www.chemlex.com/jobs.html"
+    },
+    {
+     "title": "C# Software Engineer",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://www.chemlex.com/jobs.html"
+    },
+    {
+     "title": "Mechanical Engineer",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://www.chemlex.com/jobs.html"
+    }
+   ]
+  },
+  {
    "name": "Cognition",
    "type": "AI coding tools",
    "careers_url": "https://cognition.com/careers",
@@ -2407,6 +2480,136 @@ window.DASHBOARD_DATA = {
      "location": "Singapore",
      "cat": "Non-technical",
      "url": "https://jobs.ashbyhq.com/cognition/f3f66989-9423-4aa8-b3f3-0e1ae0528c5a"
+    }
+   ]
+  },
+  {
+   "name": "Cohere",
+   "type": "Frontier AI labs",
+   "careers_url": "https://cohere.com/careers",
+   "segment": "Frontier lab (enterprise)",
+   "hq": "Toronto",
+   "singapore_office": true,
+   "verified": "2026-12-28",
+   "roles": [
+    {
+     "title": "Field Marketing Manager, APAC",
+     "location": "Singapore, Japan, South Korea",
+     "cat": "Non-technical",
+     "url": "https://jobs.ashbyhq.com/cohere/4a474c87-abfd-4b1b-b486-2791226a45a0"
+    },
+    {
+     "title": "Account Executive",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.ashbyhq.com/cohere/675d8ff0-f43d-46b1-8494-4387f7fbe193"
+    },
+    {
+     "title": "Revenue Enablement Manager - APAC",
+     "location": "Singapore, Japan, South Korea",
+     "cat": "Non-technical",
+     "url": "https://jobs.ashbyhq.com/cohere/653e8ebb-bed4-4dae-b4bf-e936d6422a72"
+    }
+   ]
+  },
+  {
+   "name": "CoreWeave",
+   "careers_url": "https://coreweave.com/careers/apac",
+   "segment": "AI cloud",
+   "hq": "Livingston, NJ",
+   "singapore_office": true,
+   "type": "AI cloud & inference",
+   "verified": "2026-12-30",
+   "roles": [
+    {
+     "title": "Principal Design Engineer APAC",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://coreweave.com/careers/job?gh_jid=4734793006&board=coreweaveapac"
+    },
+    {
+     "title": "Operations Engineer I",
+     "location": "Singapore",
+     "cat": "Infrastructure & Security",
+     "url": "https://coreweave.com/careers/job?gh_jid=4731338006&board=coreweaveapac"
+    },
+    {
+     "title": "Senior Security Engineer, Advanced Response",
+     "location": "Singapore",
+     "cat": "Infrastructure & Security",
+     "url": "https://coreweave.com/careers/job?gh_jid=4732115006&board=coreweaveapac"
+    },
+    {
+     "title": "Senior Specialist Field Engineer - AI Training and HPC",
+     "location": "Singapore",
+     "cat": "Solutions & Support Engineering",
+     "url": "https://coreweave.com/careers/job?gh_jid=4649044006&board=coreweaveapac"
+    },
+    {
+     "title": "Senior Specialist Field Engineer - Compute Infrastructure",
+     "location": "Singapore",
+     "cat": "Solutions & Support Engineering",
+     "url": "https://coreweave.com/careers/job?gh_jid=4711312006&board=coreweaveapac"
+    },
+    {
+     "title": "Senior Specialist Field Engineer - Kubernetes",
+     "location": "Singapore",
+     "cat": "Solutions & Support Engineering",
+     "url": "https://coreweave.com/careers/job?gh_jid=4649036006&board=coreweaveapac"
+    },
+    {
+     "title": "Senior Specialist Field Engineer - Networking",
+     "location": "Singapore",
+     "cat": "Solutions & Support Engineering",
+     "url": "https://coreweave.com/careers/job?gh_jid=4688579006&board=coreweaveapac"
+    },
+    {
+     "title": "Senior Specialist Field Engineer - Storage",
+     "location": "Singapore",
+     "cat": "Solutions & Support Engineering",
+     "url": "https://coreweave.com/careers/job?gh_jid=4688583006&board=coreweaveapac"
+    },
+    {
+     "title": "Technical Support Engineer II (Cloud)",
+     "location": "Singapore",
+     "cat": "Solutions & Support Engineering",
+     "url": "https://coreweave.com/careers/job?gh_jid=4721117006&board=coreweaveapac"
+    },
+    {
+     "title": "Technical Support Engineer III (Cloud)",
+     "location": "Singapore",
+     "cat": "Solutions & Support Engineering",
+     "url": "https://coreweave.com/careers/job?gh_jid=4649049006&board=coreweaveapac"
+    },
+    {
+     "title": "Operations Manager, Fleet Reliability",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://coreweave.com/careers/job?gh_jid=4731335006&board=coreweaveapac"
+    },
+    {
+     "title": "Senior Technical Solutions Manager",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://coreweave.com/careers/job?gh_jid=4702101006&board=coreweaveapac"
+    },
+    {
+     "title": "Associate General Counsel, Regulatory/Compliance (APAC)",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://coreweave.com/careers/job?gh_jid=4714156006&board=coreweaveapac"
+    },
+    {
+     "title": "Senior Manager Site Selection (APAC)",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://coreweave.com/careers/job?gh_jid=4727032006&board=coreweaveapac"
+    },
+    {
+     "title": "Senior Global Supply Chain Manager, APAC",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://coreweave.com/careers/job?gh_jid=4730990006&board=coreweaveapac"
     }
    ]
   },
@@ -2779,6 +2982,29 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
+   "name": "ElevenLabs",
+   "type": "Voice AI",
+   "careers_url": "https://elevenlabs.io/careers/positions",
+   "segment": "Voice AI",
+   "hq": "London / New York",
+   "singapore_office": true,
+   "verified": "2026-12-28",
+   "roles": [
+    {
+     "title": "Offline Media Buyer",
+     "location": "Singapore, United States, Ireland, Croatia, Japan, Mexico, Italy, Poland, United Kingdom, India, United Arab Emirates, Canada",
+     "cat": "Non-technical",
+     "url": "https://elevenlabs.io/careers/e2bc0a9f-15b5-49a1-a796-2dc9b2f5b7ac/offline-media-buyer"
+    },
+    {
+     "title": "APAC Performance Marketer",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://elevenlabs.io/careers/1758cdcf-d7d4-4cfe-83d0-a4cc7b31490e/apac-performance-marketer"
+    }
+   ]
+  },
+  {
    "name": "Exa",
    "type": "AI agents & search",
    "careers_url": "https://jobs.ashbyhq.com/exa",
@@ -2914,6 +3140,16 @@ window.DASHBOARD_DATA = {
    "hq": "Palo Alto",
    "singapore_office": true,
    "type": "AI agents & search",
+   "verified": "2026-12-30",
+   "roles": []
+  },
+  {
+   "name": "Glean",
+   "careers_url": "https://www.glean.com/careers",
+   "segment": "Enterprise AI search",
+   "hq": "Palo Alto",
+   "singapore_office": true,
+   "type": "Enterprise AI & data platforms",
    "verified": "2026-12-30",
    "roles": []
   },
@@ -3238,6 +3474,23 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
+   "name": "Heidi Health",
+   "type": "AI for science, health & industry",
+   "careers_url": "https://www.heidihealth.com/careers",
+   "segment": "AI medical scribe",
+   "hq": "Melbourne",
+   "singapore_office": true,
+   "verified": "2026-12-28",
+   "roles": [
+    {
+     "title": "Enterprise Account Executive",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://www.heidihealth.com/en-us/careers/406e5e54-d125-4e8a-a601-dd06998f4001"
+    }
+   ]
+  },
+  {
    "name": "HeyGen",
    "type": "Generative AI (video & content)",
    "careers_url": "https://www.heygen.com/careers",
@@ -3259,6 +3512,31 @@ window.DASHBOARD_DATA = {
      "url": "https://job-boards.greenhouse.io/heygen/jobs/5250979007"
     }
    ]
+  },
+  {
+   "name": "Higgsfield",
+   "type": "Generative AI (video & content)",
+   "careers_url": "https://higgsfield.ai/careers",
+   "segment": "AI video generation",
+   "hq": "San Francisco",
+   "singapore_office": false,
+   "roles": [
+    {
+     "title": "Strategic Account Executive, Singapore — Advertising and Entertainment",
+     "location": "Singapore",
+     "cat": "Non-technical"
+    }
+   ]
+  },
+  {
+   "name": "Holmusk",
+   "type": "AI for science, health & industry",
+   "careers_url": "https://www.holmusk.com/careers",
+   "segment": "Healthcare AI & real-world evidence",
+   "hq": "Singapore",
+   "singapore_office": true,
+   "stale": true,
+   "roles": []
   },
   {
    "name": "Horizon3.ai",
@@ -3309,6 +3587,33 @@ window.DASHBOARD_DATA = {
      "title": "APAC Cloud Solution Architect (AI)",
      "location": "Singapore",
      "cat": "Solutions & Support Engineering"
+    }
+   ]
+  },
+  {
+   "name": "Hugging Face",
+   "careers_url": "https://apply.workable.com/huggingface/",
+   "segment": "Open-source AI",
+   "hq": "New York / Paris",
+   "singapore_office": false,
+   "type": "AI cloud & inference",
+   "verified": "2026-12-30",
+   "roles": []
+  },
+  {
+   "name": "Hypotenuse AI",
+   "type": "Generative AI (video & content)",
+   "careers_url": "https://www.ycombinator.com/companies/hypotenuse-ai/jobs",
+   "segment": "Generative AI for e-commerce",
+   "hq": "Singapore",
+   "singapore_office": true,
+   "verified": "2026-12-27",
+   "roles": [
+    {
+     "title": "Forward Deployed Product Manager (Ecommerce & AI) - Singapore/United States",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://www.ycombinator.com/companies/hypotenuse-ai/jobs/6mRuSQF-forward-deployed-product-manager-ecommerce-ai-singapore-united-states"
     }
    ]
   },
@@ -4051,6 +4356,16 @@ window.DASHBOARD_DATA = {
      "url": "https://careers.nebius.com/?gh_jid=5008195101"
     }
    ]
+  },
+  {
+   "name": "NextBillion.ai",
+   "careers_url": "https://careers.nextbillion.ai/",
+   "segment": "AI for maps & logistics",
+   "hq": "Singapore",
+   "singapore_office": true,
+   "type": "AI for science, health & industry",
+   "verified": "2026-12-30",
+   "roles": []
   },
   {
    "name": "Notion",
@@ -5724,6 +6039,16 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
+   "name": "Silent Eight",
+   "type": "AI for finance & security",
+   "careers_url": "https://silenteight.teamtailor.com/jobs",
+   "segment": "AI for financial crime",
+   "hq": "Singapore",
+   "singapore_office": true,
+   "verified": "2026-12-30",
+   "roles": []
+  },
+  {
    "name": "Snowflake",
    "type": "Enterprise AI & data platforms",
    "careers_url": "https://careers.snowflake.com/",
@@ -6175,6 +6500,16 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
+   "name": "Tookitaki",
+   "careers_url": "https://tookitaki.com/careers",
+   "segment": "AI for financial crime",
+   "hq": "Singapore",
+   "singapore_office": true,
+   "type": "AI for finance & security",
+   "verified": "2026-12-30",
+   "roles": []
+  },
+  {
    "name": "Unravel Carbon",
    "type": "AI for science, health & industry",
    "careers_url": "https://careers-page.com/unravel-carbon-pte-ltd",
@@ -6300,6 +6635,16 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
+   "name": "ViSenze",
+   "careers_url": "https://apply.workable.com/visenze/",
+   "segment": "Visual search AI",
+   "hq": "Singapore",
+   "singapore_office": true,
+   "type": "Consumer & e-commerce AI",
+   "verified": "2026-12-30",
+   "roles": []
+  },
+  {
    "name": "watchTowr",
    "careers_url": "https://careers.watchtowr.com/",
    "segment": "AI-driven cybersecurity",
@@ -6314,6 +6659,16 @@ window.DASHBOARD_DATA = {
    ],
    "type": "AI for finance & security",
    "verified": "2026-11-19"
+  },
+  {
+   "name": "WeRide",
+   "type": "Robotics & autonomous systems",
+   "careers_url": "https://www.weride.ai/careers",
+   "segment": "Autonomous driving",
+   "hq": "Guangzhou",
+   "singapore_office": true,
+   "stale": true,
+   "roles": []
   },
   {
    "name": "WIZ.AI",
@@ -6429,6 +6784,35 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
+   "name": "xAI",
+   "type": "Frontier AI labs",
+   "careers_url": "https://x.ai/careers/open-roles",
+   "segment": "Frontier AI models (Grok)",
+   "hq": "Palo Alto",
+   "singapore_office": "Singapore",
+   "verified": "2026-12-28",
+   "roles": [
+    {
+     "title": "Client Partner, Digital Native & E-commerce",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8946405002"
+    },
+    {
+     "title": "Lead, Singapore Center of Excellence (Safety)",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8946370002"
+    },
+    {
+     "title": "Senior Analyst, Legal Operations (Legal Demands)",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8971875002"
+    }
+   ]
+  },
+  {
    "name": "Zilliz",
    "type": "Enterprise AI & data platforms",
    "careers_url": "https://zilliz.com/careers",
@@ -6475,156 +6859,9 @@ window.DASHBOARD_DATA = {
      "cat": "Applied AI & Deployment"
     }
    ]
-  },
-  {
-   "name": "Cohere",
-   "type": "Frontier AI labs",
-   "careers_url": "https://cohere.com/careers",
-   "segment": "Frontier lab (enterprise)",
-   "hq": "Toronto",
-   "singapore_office": true,
-   "verified": "2026-12-28",
-   "roles": [
-    {
-     "title": "Field Marketing Manager, APAC",
-     "location": "Singapore, Japan, South Korea",
-     "cat": "Non-technical",
-     "url": "https://jobs.ashbyhq.com/cohere/4a474c87-abfd-4b1b-b486-2791226a45a0"
-    },
-    {
-     "title": "Account Executive",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://jobs.ashbyhq.com/cohere/675d8ff0-f43d-46b1-8494-4387f7fbe193"
-    },
-    {
-     "title": "Revenue Enablement Manager - APAC",
-     "location": "Singapore, Japan, South Korea",
-     "cat": "Non-technical",
-     "url": "https://jobs.ashbyhq.com/cohere/653e8ebb-bed4-4dae-b4bf-e936d6422a72"
-    }
-   ]
-  },
-  {
-   "name": "ElevenLabs",
-   "type": "Voice AI",
-   "careers_url": "https://elevenlabs.io/careers/positions",
-   "segment": "Voice AI",
-   "hq": "London / New York",
-   "singapore_office": true,
-   "verified": "2026-12-28",
-   "roles": [
-    {
-     "title": "Offline Media Buyer",
-     "location": "Singapore, United States, Ireland, Croatia, Japan, Mexico, Italy, Poland, United Kingdom, India, United Arab Emirates, Canada",
-     "cat": "Non-technical",
-     "url": "https://elevenlabs.io/careers/e2bc0a9f-15b5-49a1-a796-2dc9b2f5b7ac/offline-media-buyer"
-    },
-    {
-     "title": "APAC Performance Marketer",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://elevenlabs.io/careers/1758cdcf-d7d4-4cfe-83d0-a4cc7b31490e/apac-performance-marketer"
-    }
-   ]
-  },
-  {
-   "name": "Heidi Health",
-   "type": "AI for science, health & industry",
-   "careers_url": "https://www.heidihealth.com/careers",
-   "segment": "AI medical scribe",
-   "hq": "Melbourne",
-   "singapore_office": true,
-   "verified": "2026-12-28",
-   "roles": [
-    {
-     "title": "Enterprise Account Executive",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://www.heidihealth.com/en-us/careers/406e5e54-d125-4e8a-a601-dd06998f4001"
-    }
-   ]
-  },
-  {
-   "name": "Higgsfield",
-   "type": "Generative AI (video & content)",
-   "careers_url": "https://higgsfield.ai/careers",
-   "segment": "AI video generation",
-   "hq": "San Francisco",
-   "singapore_office": false,
-   "roles": [
-    {
-     "title": "Strategic Account Executive, Singapore — Advertising and Entertainment",
-     "location": "Singapore",
-     "cat": "Non-technical"
-    }
-   ]
-  },
-  {
-   "name": "Hypotenuse AI",
-   "type": "Generative AI (video & content)",
-   "careers_url": "https://www.ycombinator.com/companies/hypotenuse-ai/jobs",
-   "segment": "Generative AI for e-commerce",
-   "hq": "Singapore",
-   "singapore_office": true,
-   "verified": "2026-12-27",
-   "roles": [
-    {
-     "title": "Forward Deployed Product Manager (Ecommerce & AI) - Singapore/United States",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://www.ycombinator.com/companies/hypotenuse-ai/jobs/6mRuSQF-forward-deployed-product-manager-ecommerce-ai-singapore-united-states"
-    }
-   ]
-  },
-  {
-   "name": "&Truth",
-   "type": "AI for finance & security",
-   "careers_url": "https://andtruth.com/careers/",
-   "segment": "AI-assisted formal verification of code",
-   "hq": "Palo Alto (international HQ Singapore)",
-   "singapore_office": true,
-   "roles": [
-    {
-     "title": "Excited to join our mission? Tell us more.",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://jobs.ashbyhq.com/andtruth/163588d2-05f9-4f90-aefe-c8c5778e3a40"
-    }
-   ],
-   "verified": "2026-12-20"
-  },
-  {
-   "name": "xAI",
-   "type": "Frontier AI labs",
-   "careers_url": "https://x.ai/careers/open-roles",
-   "segment": "Frontier AI models (Grok)",
-   "hq": "Palo Alto",
-   "singapore_office": "Singapore",
-   "verified": "2026-12-28",
-   "roles": [
-    {
-     "title": "Client Partner, Digital Native & E-commerce",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8946405002"
-    },
-    {
-     "title": "Lead, Singapore Center of Excellence (Safety)",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8946370002"
-    },
-    {
-     "title": "Senior Analyst, Legal Operations (Legal Demands)",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8971875002"
-    }
-   ]
   }
  ],
- "sources": "Roles counted from each company's official careers listing filtered to Singapore on 28 Dec 2026. EDB key accounts marked 'Checked' come from the daily key-account hiring tracker. Nine companies were re-checked on 30 Dec 2026; seven of them had no open roles for people based in Singapore.",
+ "sources": "Roles counted from each company's official careers listing filtered to Singapore on 28 Dec 2026. EDB key accounts marked 'Checked' come from the daily key-account hiring tracker. 21 companies were re-checked on 30 Dec 2026.",
  "categories": [
   "Applied AI & Deployment",
   "Infrastructure & Security",
