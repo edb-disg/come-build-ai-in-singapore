@@ -11,6 +11,7 @@ window.DASHBOARD_DATA = {
    "segment": "AI-assisted formal verification of code",
    "hq": "Palo Alto (international HQ Singapore)",
    "singapore_office": true,
+   "verified": "2026-12-20",
    "roles": [
     {
      "title": "Excited to join our mission? Tell us more.",
@@ -18,8 +19,7 @@ window.DASHBOARD_DATA = {
      "cat": "Non-technical",
      "url": "https://jobs.ashbyhq.com/andtruth/163588d2-05f9-4f90-aefe-c8c5778e3a40"
     }
-   ],
-   "verified": "2026-12-20"
+   ]
   },
   {
    "name": "ADVANCE.AI",
@@ -70,16 +70,29 @@ window.DASHBOARD_DATA = {
   {
    "name": "Agoda",
    "type": "Consumer & e-commerce AI",
-   "careers_url": "https://careersatagoda.com/",
+   "careers_url": "https://careersatagoda.com/vacancies/?location=singapore",
    "segment": "Travel AI",
    "hq": "Singapore",
    "singapore_office": true,
-   "stale": true,
+   "verified": "2026-12-30",
    "roles": [
     {
-     "title": "Lead Data Scientist/Machine Learning Engineer (Singapore based)",
+     "title": "Lead Data Scientist – (Singapore Based)",
      "location": "Singapore",
-     "cat": "Machine Learning & Data"
+     "cat": "Machine Learning & Data",
+     "url": "https://careersatagoda.com/job/7009865-lead-data-scientist-singapore-based/"
+    },
+    {
+     "title": "[Data Scientist] Principal Data Scientist – SG",
+     "location": "Singapore",
+     "cat": "Machine Learning & Data",
+     "url": "https://careersatagoda.com/job/8229408-data-scientist-principal-data-scientist-sg/"
+    },
+    {
+     "title": "Lead/Principal Data Scientist",
+     "location": "Singapore",
+     "cat": "Machine Learning & Data",
+     "url": "https://careersatagoda.com/job/8238989-lead-principal-data-scientist/"
     }
    ]
   },
@@ -1199,7 +1212,7 @@ window.DASHBOARD_DATA = {
    "segment": "Speech AI",
    "hq": "San Francisco",
    "singapore_office": false,
-   "verified": "2026-11-13",
+   "verified": "2026-12-30",
    "roles": [
     {
      "title": "Forward Deployed Engineer, Triage",
@@ -1959,11 +1972,11 @@ window.DASHBOARD_DATA = {
   },
   {
    "name": "Baseten",
+   "type": "AI cloud & inference",
    "careers_url": "https://www.baseten.co/careers/",
    "segment": "AI inference platform",
    "hq": "San Francisco",
    "singapore_office": false,
-   "type": "AI cloud & inference",
    "verified": "2026-12-30",
    "roles": []
   },
@@ -2020,10 +2033,12 @@ window.DASHBOARD_DATA = {
   },
   {
    "name": "Bot MD",
+   "type": "AI for science, health & industry",
    "careers_url": "https://www.workatastartup.com/companies/bot-md",
    "segment": "Healthcare AI",
    "hq": "Singapore",
    "singapore_office": true,
+   "stale": true,
    "roles": [
     {
      "title": "Senior Product Data Engineer, Bot MD Care",
@@ -2035,9 +2050,7 @@ window.DASHBOARD_DATA = {
      "location": "Singapore",
      "cat": "Software & Hardware Engineering"
     }
-   ],
-   "type": "AI for science, health & industry",
-   "stale": true
+   ]
   },
   {
    "name": "Botsync",
@@ -2323,10 +2336,12 @@ window.DASHBOARD_DATA = {
   },
   {
    "name": "Cerebras",
+   "type": "AI compute & chips",
    "careers_url": "https://www.cerebras.ai/careers",
    "segment": "AI compute",
    "hq": "Sunnyvale",
    "singapore_office": true,
+   "stale": true,
    "roles": [
     {
      "title": "AI Solutions Architect, Presales APJ",
@@ -2343,17 +2358,15 @@ window.DASHBOARD_DATA = {
      "location": "Singapore",
      "cat": "Solutions & Support Engineering"
     }
-   ],
-   "type": "AI compute & chips",
-   "stale": true
+   ]
   },
   {
    "name": "ChemLex",
+   "type": "AI for science, health & industry",
    "careers_url": "https://www.chemlex.com/jobs.html",
    "segment": "AI for science (self-driving lab)",
    "hq": "Singapore",
    "singapore_office": true,
-   "type": "AI for science, health & industry",
    "verified": "2026-12-30",
    "roles": [
     {
@@ -2514,11 +2527,11 @@ window.DASHBOARD_DATA = {
   },
   {
    "name": "CoreWeave",
+   "type": "AI cloud & inference",
    "careers_url": "https://coreweave.com/careers/apac",
    "segment": "AI cloud",
    "hq": "Livingston, NJ",
    "singapore_office": true,
-   "type": "AI cloud & inference",
    "verified": "2026-12-30",
    "roles": [
     {
@@ -2924,11 +2937,11 @@ window.DASHBOARD_DATA = {
   },
   {
    "name": "Deepgram",
+   "type": "Voice AI",
    "careers_url": "https://deepgram.com/careers",
    "segment": "Voice AI",
    "hq": "San Francisco",
    "singapore_office": true,
-   "type": "Voice AI",
    "verified": "2026-12-28",
    "roles": [
     {
@@ -3135,21 +3148,21 @@ window.DASHBOARD_DATA = {
   },
   {
    "name": "Genspark",
+   "type": "AI agents & search",
    "careers_url": "https://www.genspark.ai/careers",
    "segment": "AI agents",
    "hq": "Palo Alto",
    "singapore_office": true,
-   "type": "AI agents & search",
    "verified": "2026-12-30",
    "roles": []
   },
   {
    "name": "Glean",
+   "type": "Enterprise AI & data platforms",
    "careers_url": "https://www.glean.com/careers",
    "segment": "Enterprise AI search",
    "hq": "Palo Alto",
    "singapore_office": true,
-   "type": "Enterprise AI & data platforms",
    "verified": "2026-12-30",
    "roles": []
   },
@@ -3459,17 +3472,37 @@ window.DASHBOARD_DATA = {
    "segment": "AI for legal and professional services",
    "hq": "San Francisco",
    "singapore_office": true,
-   "verified": "2026-11-19",
+   "verified": "2026-12-30",
    "roles": [
     {
-     "title": "Legal Engineer, Product Specialist",
+     "title": "Customer Success Leader, Singapore",
      "location": "Singapore",
-     "cat": "Solutions & Support Engineering"
+     "cat": "Non-technical",
+     "url": "https://jobs.ashbyhq.com/harvey/0078cf37-4076-47ac-acaa-37a83334b43c"
+    },
+    {
+     "title": "Enterprise Account Executive",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.ashbyhq.com/harvey/00490dce-ffff-44f8-a28e-fc6b27d17b1c"
     },
     {
      "title": "Head of Legal Engineering, APAC",
      "location": "Singapore",
-     "cat": "Solutions & Support Engineering"
+     "cat": "Non-technical",
+     "url": "https://jobs.ashbyhq.com/harvey/b8e8a8a6-9609-4095-af49-ba7dcf82dbe1"
+    },
+    {
+     "title": "Legal Engineer, Custom Solutions",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.ashbyhq.com/harvey/acfe78ba-48f7-4668-b990-44c39f95a8c0"
+    },
+    {
+     "title": "Legal Engineer, Product Specialist",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.ashbyhq.com/harvey/389a98fb-f2d5-4b68-a550-4000bdb502de"
     }
    ]
   },
@@ -3592,11 +3625,11 @@ window.DASHBOARD_DATA = {
   },
   {
    "name": "Hugging Face",
+   "type": "AI cloud & inference",
    "careers_url": "https://apply.workable.com/huggingface/",
    "segment": "Open-source AI",
    "hq": "New York / Paris",
    "singapore_office": false,
-   "type": "AI cloud & inference",
    "verified": "2026-12-30",
    "roles": []
   },
@@ -3650,13 +3683,25 @@ window.DASHBOARD_DATA = {
    "segment": "Agent engineering platform",
    "hq": "San Francisco",
    "singapore_office": true,
-   "verified": "2026-11-29",
+   "verified": "2026-12-30",
    "roles": [
     {
-     "title": "Deployed Engineer (Singapore) - APAC",
+     "title": "Deployed Engineer, Professional Services (APAC)",
+     "location": "Singapore",
+     "cat": "Applied AI & Deployment",
+     "url": "https://jobs.ashbyhq.com/langchain/0ee73994-b8a3-4a75-9675-da536abd3e10"
+    },
+    {
+     "title": "Deployed Engineer (Singapore)",
      "location": "Singapore",
      "cat": "Applied AI & Deployment",
      "url": "https://jobs.ashbyhq.com/langchain/c02afa2f-5544-411d-a4e2-8bdc199b0c53"
+    },
+    {
+     "title": "Regional Vice President, Sales (APAC)",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.ashbyhq.com/langchain/5b20b362-a407-4d12-934c-4ae0d2028432"
     }
    ]
   },
@@ -3807,6 +3852,7 @@ window.DASHBOARD_DATA = {
    "hq": "Singapore",
    "singapore_office": true,
    "verified": "2026-12-05",
+   "stale": true,
    "roles": [
     {
      "title": "Senior Site Reliability Engineer (SRE)",
@@ -3880,8 +3926,7 @@ window.DASHBOARD_DATA = {
      "cat": "Non-technical",
      "url": "https://manus.im/careers"
     }
-   ],
-   "stale": true
+   ]
   },
   {
    "name": "Mastercard",
@@ -4072,6 +4117,7 @@ window.DASHBOARD_DATA = {
    "segment": "Multimodal foundation models",
    "hq": "Shanghai",
    "singapore_office": true,
+   "verified": "2026-12-28",
    "roles": [
     {
      "title": "全球 AI 商业化策略与生态合作 (Global AI Commercialization Strategy & Ecosystem Partnerships)",
@@ -4103,16 +4149,15 @@ window.DASHBOARD_DATA = {
      "cat": "Applied AI & Deployment",
      "url": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/7203339313111058725/detail"
     }
-   ],
-   "verified": "2026-12-28"
+   ]
   },
   {
    "name": "MiroMind",
+   "type": "Frontier AI labs",
    "careers_url": "https://www.linkedin.com/company/miromind-ai/jobs/",
    "segment": "Foundation model lab",
    "hq": "Singapore",
    "singapore_office": true,
-   "type": "Frontier AI labs",
    "verified": "2026-12-07",
    "roles": [
     {
@@ -4257,13 +4302,37 @@ window.DASHBOARD_DATA = {
    "segment": "AI cloud and GPU infrastructure",
    "hq": "Amsterdam",
    "singapore_office": true,
-   "verified": "2026-12-07",
+   "verified": "2026-12-30",
    "roles": [
+    {
+     "title": "Construction Project Manager",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://careers.nebius.com/job?gh_jid=5042239101"
+    },
+    {
+     "title": "Data Center - Electrical Design Engineer",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://careers.nebius.com/job?gh_jid=4934595101"
+    },
     {
      "title": "Data Center - L3 Support Engineer",
      "location": "Singapore",
      "cat": "Solutions & Support Engineering",
      "url": "https://careers.nebius.com/job?gh_jid=4977022101"
+    },
+    {
+     "title": "Due Diligence & Project Development Manager, Singapore",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://careers.nebius.com/job?gh_jid=4937231101"
+    },
+    {
+     "title": "Electrical Design Engineer (MV/HV)",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://careers.nebius.com/job?gh_jid=4999585101"
     },
     {
      "title": "Engineering manager - Network infrastructure - APAC",
@@ -4284,86 +4353,61 @@ window.DASHBOARD_DATA = {
      "url": "https://careers.nebius.com/job?gh_jid=4939377101"
     },
     {
+     "title": "Mechanical Design Engineer",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://careers.nebius.com/job?gh_jid=4934596101"
+    },
+    {
+     "title": "Mechanical Design Engineer",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://careers.nebius.com/job?gh_jid=4999620101"
+    },
+    {
      "title": "Network Engineer",
      "location": "Singapore",
-     "cat": "Infrastructure & Security",
-     "url": "https://careers.nebius.com/job?gh_jid=4973613101"
+     "cat": "Infrastructure & Security"
+    },
+    {
+     "title": "Partner Development Manager, APJ",
+     "location": "Singapore",
+     "cat": "Non-technical"
+    },
+    {
+     "title": "Regional Warehouse Manager APAC",
+     "location": "Singapore",
+     "cat": "Non-technical"
     },
     {
      "title": "Senior Customer AI Engineer - Token Factory",
      "location": "Singapore",
-     "cat": "Applied AI & Deployment",
-     "url": "https://careers.nebius.com/job?gh_jid=5000612101"
+     "cat": "Applied AI & Deployment"
     },
     {
-     "title": "Sr. Enterprise Network Engineer",
+     "title": "Service Desk Technician Tier 1",
      "location": "Singapore",
-     "cat": "Infrastructure & Security",
-     "url": "https://careers.nebius.com/job?gh_jid=4955502101"
+     "cat": "Non-technical"
     },
     {
-     "title": "Staff Site Reliability engineer - Network infrastructure - APAC",
+     "title": "Site Selection Manager, APAC",
      "location": "Singapore",
-     "cat": "Infrastructure & Security",
-     "url": "https://careers.nebius.com/job?gh_jid=4988410101"
+     "cat": "Non-technical"
     },
     {
-     "title": "Staff Software engineer - Network infrastructure - APAC",
+     "title": "Supply Chain Manager",
      "location": "Singapore",
-     "cat": "Infrastructure & Security",
-     "url": "https://careers.nebius.com/job?gh_jid=4988384101"
-    },
-    {
-     "title": "Account Executive, APJ",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://careers.nebius.com/?gh_jid=5000282101"
-    },
-    {
-     "title": "APAC Regional Security Manager",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://careers.nebius.com/?gh_jid=4996582101"
-    },
-    {
-     "title": "APAC Supply Chain Security Manager",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://careers.nebius.com/?gh_jid=4976937101"
-    },
-    {
-     "title": "Builder Community Manager",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://careers.nebius.com/?gh_jid=4936667101"
-    },
-    {
-     "title": "Data Center - Project Development Manager",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://careers.nebius.com/?gh_jid=4923773101"
-    },
-    {
-     "title": "Data Center - Site Selection & Colocation Manager",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://careers.nebius.com/?gh_jid=4923767101"
-    },
-    {
-     "title": "Executive Assistant & Office Manager",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://careers.nebius.com/?gh_jid=5008195101"
+     "cat": "Non-technical"
     }
    ]
   },
   {
    "name": "NextBillion.ai",
+   "type": "AI for science, health & industry",
    "careers_url": "https://careers.nextbillion.ai/",
    "segment": "AI for maps & logistics",
    "hq": "Singapore",
    "singapore_office": true,
-   "type": "AI for science, health & industry",
    "verified": "2026-12-30",
    "roles": []
   },
@@ -5496,11 +5540,11 @@ window.DASHBOARD_DATA = {
   },
   {
    "name": "Perplexity",
+   "type": "AI agents & search",
    "careers_url": "https://www.perplexity.ai/hub/careers",
    "segment": "AI search",
    "hq": "San Francisco",
    "singapore_office": false,
-   "type": "AI agents & search",
    "verified": "2026-12-30",
    "roles": []
   },
@@ -5511,7 +5555,7 @@ window.DASHBOARD_DATA = {
    "segment": "Physics AI for engineering",
    "hq": "London",
    "singapore_office": true,
-   "verified": "2026-09-25",
+   "verified": "2026-12-30",
    "roles": [
     {
      "title": "CFD Engineer",
@@ -5532,16 +5576,16 @@ window.DASHBOARD_DATA = {
      "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4860241101"
     },
     {
+     "title": "Platform Support Engineer",
+     "location": "Singapore",
+     "cat": "Solutions & Support Engineering",
+     "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5024282101"
+    },
+    {
      "title": "Principal CFD Engineer",
      "location": "Singapore",
      "cat": "Software & Hardware Engineering",
      "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4750020101"
-    },
-    {
-     "title": "Principal Data Scientist / Algorithm Engineer",
-     "location": "Singapore",
-     "cat": "Machine Learning & Data",
-     "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4749980101"
     },
     {
      "title": "Principal Machine Learning Engineer",
@@ -5550,13 +5594,37 @@ window.DASHBOARD_DATA = {
      "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4749999101"
     },
     {
+     "title": "Senior Deployment Strategist",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4999616101"
+    },
+    {
      "title": "Senior Forward Deployed Software Engineer",
      "location": "Singapore",
      "cat": "Applied AI & Deployment",
      "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4750017101"
     },
     {
-     "title": "Applied Scientist - All Levels",
+     "title": "Senior Simulation Engineer - Electrochemistry and Coatings",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5055930101"
+    },
+    {
+     "title": "Senior Simulation Engineer - Thermal Process",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5011110101"
+    },
+    {
+     "title": "People Operations & Partnership Specialist",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5088236101"
+    },
+    {
+     "title": "Applied Research Scientist (All Levels)",
      "location": "Singapore",
      "cat": "Research",
      "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4922319101"
@@ -5564,7 +5632,7 @@ window.DASHBOARD_DATA = {
     {
      "title": "Senior Applied Engineer",
      "location": "Singapore",
-     "cat": "Software & Hardware Engineering",
+     "cat": "Applied AI & Deployment",
      "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4922467101"
     }
    ]
@@ -5688,11 +5756,11 @@ window.DASHBOARD_DATA = {
   },
   {
    "name": "Replit",
+   "type": "AI coding tools",
    "careers_url": "https://replit.com/careers",
    "segment": "AI app building",
    "hq": "San Francisco",
    "singapore_office": true,
-   "type": "AI coding tools",
    "verified": "2026-12-30",
    "roles": []
   },
@@ -6187,20 +6255,8 @@ window.DASHBOARD_DATA = {
    "segment": "Enterprise AI transformation",
    "hq": "Singapore",
    "singapore_office": true,
-   "verified": "2026-10-20",
+   "verified": "2026-12-30",
    "roles": [
-    {
-     "title": "AI/Data Intern (May - Dec 2026)",
-     "location": "Singapore",
-     "cat": "Software & Hardware Engineering",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5169522008"
-    },
-    {
-     "title": "AI Engineer",
-     "location": "Singapore",
-     "cat": "Applied AI & Deployment",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5233697008"
-    },
     {
      "title": "AI Engineer",
      "location": "Singapore",
@@ -6208,40 +6264,16 @@ window.DASHBOARD_DATA = {
      "url": "https://job-boards.greenhouse.io/temus/jobs/5180599008"
     },
     {
-     "title": "AI Engineering Lead",
+     "title": "Delivery Manager, AI",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5149948008"
+    },
+    {
+     "title": "Forward Deployed Engineer",
      "location": "Singapore",
      "cat": "Applied AI & Deployment",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5428034008"
-    },
-    {
-     "title": "Cloud DevOps Engineer",
-     "location": "Singapore",
-     "cat": "Infrastructure & Security",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5429826008"
-    },
-    {
-     "title": "Cloud Solution Architect (Azure/ AWS)",
-     "location": "Singapore",
-     "cat": "Solutions & Support Engineering",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5437437008"
-    },
-    {
-     "title": "Data Engineer",
-     "location": "Singapore",
-     "cat": "Machine Learning & Data",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5211840008"
-    },
-    {
-     "title": "Forward Deployed Software Engineer",
-     "location": "Singapore",
-     "cat": "Applied AI & Deployment",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5268937008"
-    },
-    {
-     "title": "Full Stack AI Engineer",
-     "location": "Singapore",
-     "cat": "Applied AI & Deployment",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5439381008"
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5512287008"
     },
     {
      "title": "Lead AI Engineer",
@@ -6256,22 +6288,16 @@ window.DASHBOARD_DATA = {
      "url": "https://job-boards.greenhouse.io/temus/jobs/5233700008"
     },
     {
-     "title": "Lead Data Engineer",
+     "title": "Lead, Forward Deployed Engineering",
      "location": "Singapore",
-     "cat": "Machine Learning & Data",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5412085008"
+     "cat": "Applied AI & Deployment",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5512300008"
     },
     {
-     "title": "NewGen Technical Lead",
+     "title": "Senior AI Engineer",
      "location": "Singapore",
-     "cat": "Software & Hardware Engineering",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5250455008"
-    },
-    {
-     "title": "Outsystems Tech Lead",
-     "location": "Singapore",
-     "cat": "Software & Hardware Engineering",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5448659008"
+     "cat": "Applied AI & Deployment",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5180775008"
     },
     {
      "title": "Senior AI Engineer",
@@ -6280,34 +6306,22 @@ window.DASHBOARD_DATA = {
      "url": "https://job-boards.greenhouse.io/temus/jobs/5233699008"
     },
     {
-     "title": "Senior Outsystems Developer",
-     "location": "Singapore",
-     "cat": "Software & Hardware Engineering",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/4812198008"
-    },
-    {
-     "title": "Software Developer (Java/AEM)",
-     "location": "Singapore",
-     "cat": "Software & Hardware Engineering",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5419090008"
-    },
-    {
-     "title": "Software Engineer (Full Stack)",
-     "location": "Singapore",
-     "cat": "Software & Hardware Engineering",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5450589008"
-    },
-    {
-     "title": "Software Quality Engineer",
-     "location": "Singapore",
-     "cat": "Software & Hardware Engineering",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5413431008"
-    },
-    {
-     "title": "AI Product Manager",
+     "title": "Snowflake Delivery Lead",
      "location": "Singapore",
      "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5435921008"
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5512358008"
+    },
+    {
+     "title": "Data Engineer",
+     "location": "Singapore",
+     "cat": "Machine Learning & Data",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5211840008"
+    },
+    {
+     "title": "Lead Data Engineer",
+     "location": "Singapore",
+     "cat": "Machine Learning & Data",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5412085008"
     },
     {
      "title": "Business Analyst",
@@ -6316,22 +6330,82 @@ window.DASHBOARD_DATA = {
      "url": "https://job-boards.greenhouse.io/temus/jobs/5417859008"
     },
     {
-     "title": "Business Analyst (12 months contract)",
+     "title": "Delivery Lead",
      "location": "Singapore",
      "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5430881008"
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5395159008"
     },
     {
-     "title": "Consultant - Epic",
+     "title": "Senior Business Analyst",
      "location": "Singapore",
      "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/4536002008"
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5457843008"
     },
     {
-     "title": "Consultant, Manager",
+     "title": "Full Stack AI Engineer",
+     "location": "Singapore",
+     "cat": "Applied AI & Deployment",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5439381008"
+    },
+    {
+     "title": "Full-Stack Engineer",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5490250008"
+    },
+    {
+     "title": "Senior / Project Manager",
      "location": "Singapore",
      "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5428046008"
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5396597008"
+    },
+    {
+     "title": "Software Quality Engineer",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5413431008"
+    },
+    {
+     "title": "Cloud Solution Architect (Azure/ AWS)",
+     "location": "Singapore",
+     "cat": "Solutions & Support Engineering",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5437437008"
+    },
+    {
+     "title": "Outsystems Tech Lead",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5448659008"
+    },
+    {
+     "title": "Senior Outsystems Developer",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/4812198008"
+    },
+    {
+     "title": "NewGen Developer",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5459396008"
+    },
+    {
+     "title": "NewGen Solution Architect",
+     "location": "Singapore",
+     "cat": "Solutions & Support Engineering",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5516547008"
+    },
+    {
+     "title": "NewGen Technical Lead",
+     "location": "Singapore",
+     "cat": "Software & Hardware Engineering",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5250455008"
+    },
+    {
+     "title": "ServiceNow Consultant",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5466755008"
     },
     {
      "title": "Consulting, Associate",
@@ -6346,52 +6420,28 @@ window.DASHBOARD_DATA = {
      "url": "https://job-boards.greenhouse.io/temus/jobs/5130253008"
     },
     {
-     "title": "Consulting Info Day 2026",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5373632008"
-    },
-    {
-     "title": "Consulting, Senior Associate",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5437462008"
-    },
-    {
      "title": "PMO Specialist",
      "location": "Singapore",
      "cat": "Non-technical",
      "url": "https://job-boards.greenhouse.io/temus/jobs/5429815008"
     },
     {
-     "title": "Product Manager",
+     "title": "Senior Information Technology Support Specialist",
      "location": "Singapore",
      "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5444794008"
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5454884008"
     },
     {
-     "title": "Project Manager I Application",
+     "title": "Software Engineer (Full Stack)",
      "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5396597008"
+     "cat": "Software & Hardware Engineering",
+     "url": "https://job-boards.greenhouse.io/temus/jobs/5450589008"
     },
     {
-     "title": "Senior Business Analyst",
+     "title": "Consultant - Epic",
      "location": "Singapore",
      "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5457843008"
-    },
-    {
-     "title": "Delivery Lead",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5395159008"
-    },
-    {
-     "title": "Delivery Manager, AI",
-     "location": "Singapore",
-     "cat": "Non-technical",
-     "url": "https://job-boards.greenhouse.io/temus/jobs/5149948008"
+     "url": "https://job-boards.greenhouse.io/temus/jobs/4536002008"
     }
    ]
   },
@@ -6501,11 +6551,11 @@ window.DASHBOARD_DATA = {
   },
   {
    "name": "Tookitaki",
+   "type": "AI for finance & security",
    "careers_url": "https://tookitaki.com/careers",
    "segment": "AI for financial crime",
    "hq": "Singapore",
    "singapore_office": true,
-   "type": "AI for finance & security",
    "verified": "2026-12-30",
    "roles": []
   },
@@ -6636,29 +6686,29 @@ window.DASHBOARD_DATA = {
   },
   {
    "name": "ViSenze",
+   "type": "Consumer & e-commerce AI",
    "careers_url": "https://apply.workable.com/visenze/",
    "segment": "Visual search AI",
    "hq": "Singapore",
    "singapore_office": true,
-   "type": "Consumer & e-commerce AI",
    "verified": "2026-12-30",
    "roles": []
   },
   {
    "name": "watchTowr",
+   "type": "AI for finance & security",
    "careers_url": "https://careers.watchtowr.com/",
    "segment": "AI-driven cybersecurity",
    "hq": "Singapore",
    "singapore_office": true,
+   "verified": "2026-11-19",
    "roles": [
     {
      "title": "Red Team Engineer (SG)",
      "location": "Singapore",
      "cat": "Infrastructure & Security"
     }
-   ],
-   "type": "AI for finance & security",
-   "verified": "2026-11-19"
+   ]
   },
   {
    "name": "WeRide",
@@ -6861,7 +6911,7 @@ window.DASHBOARD_DATA = {
    ]
   }
  ],
- "sources": "Roles counted from each company's official careers listing filtered to Singapore on 28 Dec 2026. EDB key accounts marked 'Checked' come from the daily key-account hiring tracker. 21 companies were re-checked on 30 Dec 2026.",
+ "sources": "Roles counted from each company's official careers listing filtered to Singapore on 30 Dec 2026. EDB key accounts marked 'Checked' come from the daily key-account hiring tracker. 31 companies could not be re-confirmed and are marked as not confirmed.",
  "categories": [
   "Applied AI & Deployment",
   "Infrastructure & Security",
