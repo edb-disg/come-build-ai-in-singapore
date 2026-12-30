@@ -1924,27 +1924,6 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
-   "name": "Baseten",
-   "careers_url": "https://www.baseten.co/careers/",
-   "segment": "AI inference platform",
-   "hq": "San Francisco",
-   "singapore_office": false,
-   "roles": [
-    {
-     "title": "Applied AI Inference Engineer",
-     "location": "Remote",
-     "cat": "Applied AI & Deployment"
-    },
-    {
-     "title": "Post-Training Research Engineer",
-     "location": "Remote",
-     "cat": "Research"
-    }
-   ],
-   "type": "AI cloud & inference",
-   "stale": true
-  },
-  {
    "name": "Binance",
    "type": "AI for finance & security",
    "careers_url": "https://www.binance.com/en/careers",
@@ -1987,7 +1966,7 @@ window.DASHBOARD_DATA = {
   },
   {
    "name": "Bot MD",
-   "careers_url": "https://www.botmd.com/careers",
+   "careers_url": "https://www.workatastartup.com/companies/bot-md",
    "segment": "Healthcare AI",
    "hq": "Singapore",
    "singapore_office": true,
@@ -2093,24 +2072,69 @@ window.DASHBOARD_DATA = {
    "segment": "Marketplace AI",
    "hq": "Singapore",
    "singapore_office": true,
+   "verified": "2026-12-30",
    "roles": [
-    {
-     "title": "Machine Learning/AI Engineer",
-     "location": "Singapore",
-     "cat": "Applied AI & Deployment"
-    },
     {
      "title": "Data Scientist II",
      "location": "Singapore",
-     "cat": "Machine Learning & Data"
+     "cat": "Machine Learning & Data",
+     "url": "https://jobs.smartrecruiters.com/CarousellGroup/744000156227709"
     },
     {
-     "title": "AI Engineer Intern",
+     "title": "Used Car Sales Team Lead – C2C & Consignment",
      "location": "Singapore",
-     "cat": "Applied AI & Deployment"
+     "cat": "Non-technical",
+     "url": "https://jobs.smartrecruiters.com/CarousellGroup/744000162692340"
+    },
+    {
+     "title": "Used Car Sales Consultant (Consignment)",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.smartrecruiters.com/CarousellGroup/744000162691324"
+    },
+    {
+     "title": "Luxury Director, e-commerce & International",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.smartrecruiters.com/CarousellGroup/744000159290519"
+    },
+    {
+     "title": "Senior Manager, Business Development – Carousell Luxury",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.smartrecruiters.com/CarousellGroup/744000156219774"
+    },
+    {
+     "title": "Livestream Host (Full Time)",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.smartrecruiters.com/CarousellGroup/744000150020010"
+    },
+    {
+     "title": "Collection Assistant",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.smartrecruiters.com/CarousellGroup/744000146392759"
+    },
+    {
+     "title": "Sales & Insurance Executive (Account Management)",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.smartrecruiters.com/CarousellGroup/744000143224780"
+    },
+    {
+     "title": "Client Advisor (Luxury)",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.smartrecruiters.com/CarousellGroup/744000126219190"
+    },
+    {
+     "title": "Luxury Goods Appraiser (Handbags)",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://jobs.smartrecruiters.com/CarousellGroup/744000101002435"
     }
-   ],
-   "stale": true
+   ]
   },
   {
    "name": "Causal Labs",
@@ -2874,22 +2898,6 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
-   "name": "Genspark",
-   "careers_url": "https://www.genspark.ai/careers",
-   "segment": "AI agents",
-   "hq": "Palo Alto",
-   "singapore_office": true,
-   "roles": [
-    {
-     "title": "Software Engineer - AI Native Development",
-     "location": "Singapore",
-     "cat": "Software & Hardware Engineering"
-    }
-   ],
-   "type": "AI agents & search",
-   "stale": true
-  },
-  {
    "name": "Google Cloud",
    "type": "AI cloud & inference",
    "careers_url": "https://www.google.com/about/careers/applications/jobs/results/?location=Singapore",
@@ -3175,22 +3183,6 @@ window.DASHBOARD_DATA = {
      "title": "Lead Machine Learning Engineer (Ads)",
      "location": "Singapore",
      "cat": "Machine Learning & Data"
-    }
-   ]
-  },
-  {
-   "name": "Groq",
-   "type": "AI compute & chips",
-   "careers_url": "https://jobs.gem.com/groq",
-   "segment": "AI inference chips",
-   "hq": "Mountain View",
-   "singapore_office": false,
-   "stale": true,
-   "roles": [
-    {
-     "title": "Staff Production Engineer",
-     "location": "Remote",
-     "cat": "Infrastructure & Security"
     }
    ]
   },
@@ -5148,72 +5140,6 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
-   "name": "Patsnap",
-   "type": "AI for science, health & industry",
-   "careers_url": "https://careers.patsnap.com/",
-   "segment": "AI for R&D / IP",
-   "hq": "Singapore",
-   "singapore_office": true,
-   "verified": "2026-12-21",
-   "roles": [
-    {
-     "title": "AI Agent Engineer - Formulation Applications",
-     "location": "Singapore",
-     "cat": "Applied AI & Deployment",
-     "url": "https://careers.patsnap.com/o/ai-agent-engineer-formulation-applications"
-    },
-    {
-     "title": "Frontend Engineer Intern",
-     "location": "Singapore",
-     "cat": "Software & Hardware Engineering",
-     "url": "https://careers.patsnap.com/o/frontend-engineer-intern"
-    },
-    {
-     "title": "AI Agent Engineer – Semiconductor Applications",
-     "location": "Singapore",
-     "cat": "Applied AI & Deployment",
-     "url": "https://careers.patsnap.com/o/ai-agent-engineer-semiconductor-applications"
-    }
-   ],
-   "stale": true
-  },
-  {
-   "name": "Perplexity",
-   "careers_url": "https://www.perplexity.ai/hub/careers",
-   "segment": "AI search",
-   "hq": "San Francisco",
-   "singapore_office": false,
-   "roles": [
-    {
-     "title": "Member of Technical Staff (Software Engineer, Applied AI)",
-     "location": "Singapore",
-     "cat": "Applied AI & Deployment"
-    },
-    {
-     "title": "Member of Technical Staff (Backend Software Engineer)",
-     "location": "Singapore",
-     "cat": "Software & Hardware Engineering"
-    },
-    {
-     "title": "Member of Technical Staff (AI Software Engineer, Multimodal)",
-     "location": "Singapore",
-     "cat": "Software & Hardware Engineering"
-    },
-    {
-     "title": "Member of Technical Staff (Search Engine Developer, Search Core)",
-     "location": "Singapore",
-     "cat": "Software & Hardware Engineering"
-    },
-    {
-     "title": "Member of Technical Staff (Software Engineer, AI Platform)",
-     "location": "Singapore",
-     "cat": "Infrastructure & Security"
-    }
-   ],
-   "type": "AI agents & search",
-   "stale": true
-  },
-  {
    "name": "PhysicsX",
    "type": "AI for science, health & industry",
    "careers_url": "https://job-boards.eu.greenhouse.io/physicsx",
@@ -5345,22 +5271,6 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
-   "name": "Qdrant",
-   "type": "Enterprise AI & data platforms",
-   "careers_url": "https://jobs.ashbyhq.com/qdrant.tech",
-   "segment": "Vector database",
-   "hq": "Berlin",
-   "singapore_office": false,
-   "roles": [
-    {
-     "title": "Senior Solutions Engineer (APAC)",
-     "location": "Remote",
-     "cat": "Solutions & Support Engineering"
-    }
-   ],
-   "stale": true
-  },
-  {
    "name": "Razer",
    "type": "Consumer & e-commerce AI",
    "careers_url": "https://careers.razer.com/",
@@ -5400,32 +5310,6 @@ window.DASHBOARD_DATA = {
      "cat": "Applied AI & Deployment"
     }
    ]
-  },
-  {
-   "name": "Replit",
-   "careers_url": "https://replit.com/careers",
-   "segment": "AI app building",
-   "hq": "San Francisco",
-   "singapore_office": true,
-   "roles": [
-    {
-     "title": "Premium Support Engineer (Singapore)",
-     "location": "Singapore",
-     "cat": "Solutions & Support Engineering"
-    },
-    {
-     "title": "Premium Support Engineer (Singapore, Weekend)",
-     "location": "Singapore",
-     "cat": "Solutions & Support Engineering"
-    },
-    {
-     "title": "Premium Support Engineering Manager (Singapore)",
-     "location": "Singapore",
-     "cat": "Solutions & Support Engineering"
-    }
-   ],
-   "type": "AI coding tools",
-   "stale": true
   },
   {
    "name": "Rogo",
@@ -6227,34 +6111,33 @@ window.DASHBOARD_DATA = {
    "segment": "Climate AI",
    "hq": "Singapore",
    "singapore_office": true,
+   "verified": "2026-12-30",
    "roles": [
     {
      "title": "Machine Learning Engineer",
      "location": "Singapore",
-     "cat": "Machine Learning & Data"
+     "cat": "Machine Learning & Data",
+     "url": "https://careers-page.com/unravel-carbon-pte-ltd/job/RY9R9776"
     },
     {
      "title": "Senior Data Engineer",
      "location": "Singapore",
-     "cat": "Machine Learning & Data"
-    },
-    {
-     "title": "Data Engineer",
-     "location": "Singapore",
-     "cat": "Machine Learning & Data"
-    },
-    {
-     "title": "Software Engineer I",
-     "location": "Singapore",
-     "cat": "Software & Hardware Engineering"
+     "cat": "Machine Learning & Data",
+     "url": "https://careers-page.com/unravel-carbon-pte-ltd/job/Y6V7V7X5"
     },
     {
      "title": "Machine Learning Intern",
      "location": "Singapore",
-     "cat": "Machine Learning & Data"
+     "cat": "Machine Learning & Data",
+     "url": "https://careers-page.com/unravel-carbon-pte-ltd/job/8X595793"
+    },
+    {
+     "title": "Senior / Staff Product Manager",
+     "location": "Singapore",
+     "cat": "Non-technical",
+     "url": "https://careers-page.com/unravel-carbon-pte-ltd/job/8XR7Y8W3"
     }
-   ],
-   "stale": true
+   ]
   },
   {
    "name": "Venice",
@@ -6671,7 +6554,7 @@ window.DASHBOARD_DATA = {
    ]
   }
  ],
- "sources": "Roles counted from each company's official careers listing filtered to Singapore on 28 Dec 2026. EDB key accounts marked 'Checked' come from the daily key-account hiring tracker.",
+ "sources": "Roles counted from each company's official careers listing filtered to Singapore on 28 Dec 2026. EDB key accounts marked 'Checked' come from the daily key-account hiring tracker. Carousell and Unravel Carbon were re-checked on 30 Dec 2026, and seven companies no longer listing Singapore roles were removed.",
  "categories": [
   "Applied AI & Deployment",
   "Infrastructure & Security",
