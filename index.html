@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!doctype html>
 <html lang="en">
 <head>
@@ -6,6 +7,8 @@
 <meta name="description" content="Technical AI roles open now at companies hiring in Singapore. Developed by EDB.">
 <style>[hidden]{display:none!important}body{margin:0}img{max-width:100%}</style>
 <title>Come Build AI in Singapore</title>
+<meta name="claude:search" content="Dashboard of AI job openings at companies hiring in Singapore, grouped by role type and company type. Visitors browse technical roles, can switch on non-technical roles to see subtotals and a combined total, and open each company's careers page. A jobs board and hiring tracker with a QR code for phones.">
+
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -64,6 +67,19 @@ h1 em{font-style:normal;color:var(--accent)}
 .cobox .l{font-family:var(--font-display);font-weight:500;font-size:clamp(20px,2.6vw,26px);line-height:1.2;text-wrap:balance}
 .cobox .s{font-size:14px;color:var(--muted)}
 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.stats.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:560px){.stats.three{grid-template-columns:1fr}.stats.three .stat+.stat{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+.stat.total .n{color:var(--teal)}
+.scope{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.scope p{margin:0;font-size:13px;color:var(--muted)}
+.toggle{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--surface);color:var(--fg);padding:8px 14px 8px 10px;border-radius:999px;font:inherit;font-size:14px;font-weight:500;cursor:pointer}
+.toggle:hover{border-color:var(--teal)}
+.toggle .sw{position:relative;width:34px;height:20px;border-radius:999px;background:var(--line);flex:none;transition:background .15s}
+.toggle .sw::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .15s}
+.toggle[aria-pressed="true"]{border-color:var(--teal);background:var(--teal-soft);color:var(--teal)}
+.toggle[aria-pressed="true"] .sw{background:var(--teal)}
+.toggle[aria-pressed="true"] .sw::after{transform:translateX(14px)}
+@media (prefers-reduced-motion:reduce){.toggle .sw,.toggle .sw::after{transition:none}}
 .stat{padding:18px 16px 20px 0;display:flex;flex-direction:column;gap:4px}
 .stat+.stat{padding-left:24px;border-left:1px solid var(--line)}
 .stat .n{font-family:var(--font-display);font-weight:700;font-size:clamp(40px,6vw,64px);line-height:1;font-variant-numeric:tabular-nums}
@@ -158,7 +174,7 @@ footer p{margin:0}
     <header class="top">
       <div class="intro">
         <div class="titlerow"><h1>Come build AI in <em>Singapore</em></h1><a class="logolink" href="https://www.edb.gov.sg/" target="_blank" rel="noopener" aria-label="Developed by EDB. Visit the Singapore Economic Development Board website"><span class="by">Developed by EDB</span><img class="logo" src="edb-logo.png" alt="EDB Singapore" onerror="this.parentNode.remove()"></a></div>
-        <p class="lede">Technical AI roles open now at companies hiring in Singapore.</p>
+        <p class="lede" id="lede">Technical AI roles open now at companies hiring in Singapore.</p>
         <div class="facts">
           <span>Data as of <b class="asof">–</b></span>
           <span>Next refresh <b class="next">–</b></span>
@@ -167,11 +183,17 @@ footer p{margin:0}
       <figure class="qrbox"><svg class="qr" viewBox="-2 -2 37 37" role="img" aria-label="QR code linking to this page" xmlns="http://www.w3.org/2000/svg"><rect x="-2" y="-2" width="37" height="37" fill="#ffffff"/><path d="M0,0h1v1h-1zM1,0h1v1h-1zM2,0h1v1h-1zM3,0h1v1h-1zM4,0h1v1h-1zM5,0h1v1h-1zM6,0h1v1h-1zM10,0h1v1h-1zM13,0h1v1h-1zM16,0h1v1h-1zM19,0h1v1h-1zM20,0h1v1h-1zM21,0h1v1h-1zM23,0h1v1h-1zM26,0h1v1h-1zM27,0h1v1h-1zM28,0h1v1h-1zM29,0h1v1h-1zM30,0h1v1h-1zM31,0h1v1h-1zM32,0h1v1h-1zM0,1h1v1h-1zM6,1h1v1h-1zM10,1h1v1h-1zM12,1h1v1h-1zM13,1h1v1h-1zM14,1h1v1h-1zM15,1h1v1h-1zM16,1h1v1h-1zM24,1h1v1h-1zM26,1h1v1h-1zM32,1h1v1h-1zM0,2h1v1h-1zM2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM6,2h1v1h-1zM8,2h1v1h-1zM9,2h1v1h-1zM10,2h1v1h-1zM13,2h1v1h-1zM16,2h1v1h-1zM21,2h1v1h-1zM22,2h1v1h-1zM26,2h1v1h-1zM28,2h1v1h-1zM29,2h1v1h-1zM30,2h1v1h-1zM32,2h1v1h-1zM0,3h1v1h-1zM2,3h1v1h-1zM3,3h1v1h-1zM4,3h1v1h-1zM6,3h1v1h-1zM8,3h1v1h-1zM12,3h1v1h-1zM14,3h1v1h-1zM16,3h1v1h-1zM17,3h1v1h-1zM18,3h1v1h-1zM19,3h1v1h-1zM22,3h1v1h-1zM26,3h1v1h-1zM28,3h1v1h-1zM29,3h1v1h-1zM30,3h1v1h-1zM32,3h1v1h-1zM0,4h1v1h-1zM2,4h1v1h-1zM3,4h1v1h-1zM4,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM9,4h1v1h-1zM10,4h1v1h-1zM13,4h1v1h-1zM15,4h1v1h-1zM18,4h1v1h-1zM19,4h1v1h-1zM20,4h1v1h-1zM23,4h1v1h-1zM26,4h1v1h-1zM28,4h1v1h-1zM29,4h1v1h-1zM30,4h1v1h-1zM32,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM9,5h1v1h-1zM11,5h1v1h-1zM14,5h1v1h-1zM15,5h1v1h-1zM16,5h1v1h-1zM21,5h1v1h-1zM26,5h1v1h-1zM32,5h1v1h-1zM0,6h1v1h-1zM1,6h1v1h-1zM2,6h1v1h-1zM3,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM29,6h1v1h-1zM30,6h1v1h-1zM31,6h1v1h-1zM32,6h1v1h-1zM8,7h1v1h-1zM9,7h1v1h-1zM11,7h1v1h-1zM14,7h1v1h-1zM15,7h1v1h-1zM19,7h1v1h-1zM21,7h1v1h-1zM22,7h1v1h-1zM0,8h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM9,8h1v1h-1zM11,8h1v1h-1zM13,8h1v1h-1zM14,8h1v1h-1zM15,8h1v1h-1zM17,8h1v1h-1zM22,8h1v1h-1zM23,8h1v1h-1zM24,8h1v1h-1zM26,8h1v1h-1zM27,8h1v1h-1zM28,8h1v1h-1zM29,8h1v1h-1zM30,8h1v1h-1zM1,9h1v1h-1zM2,9h1v1h-1zM3,9h1v1h-1zM5,9h1v1h-1zM7,9h1v1h-1zM9,9h1v1h-1zM11,9h1v1h-1zM12,9h1v1h-1zM16,9h1v1h-1zM17,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM20,9h1v1h-1zM22,9h1v1h-1zM23,9h1v1h-1zM26,9h1v1h-1zM27,9h1v1h-1zM29,9h1v1h-1zM30,9h1v1h-1zM31,9h1v1h-1zM32,9h1v1h-1zM0,10h1v1h-1zM1,10h1v1h-1zM2,10h1v1h-1zM4,10h1v1h-1zM6,10h1v1h-1zM15,10h1v1h-1zM16,10h1v1h-1zM17,10h1v1h-1zM21,10h1v1h-1zM28,10h1v1h-1zM30,10h1v1h-1zM31,10h1v1h-1zM0,11h1v1h-1zM7,11h1v1h-1zM8,11h1v1h-1zM10,11h1v1h-1zM14,11h1v1h-1zM20,11h1v1h-1zM21,11h1v1h-1zM22,11h1v1h-1zM25,11h1v1h-1zM28,11h1v1h-1zM29,11h1v1h-1zM30,11h1v1h-1zM32,11h1v1h-1zM0,12h1v1h-1zM2,12h1v1h-1zM6,12h1v1h-1zM11,12h1v1h-1zM15,12h1v1h-1zM18,12h1v1h-1zM20,12h1v1h-1zM22,12h1v1h-1zM23,12h1v1h-1zM24,12h1v1h-1zM25,12h1v1h-1zM27,12h1v1h-1zM28,12h1v1h-1zM29,12h1v1h-1zM0,13h1v1h-1zM2,13h1v1h-1zM3,13h1v1h-1zM5,13h1v1h-1zM8,13h1v1h-1zM9,13h1v1h-1zM13,13h1v1h-1zM14,13h1v1h-1zM15,13h1v1h-1zM16,13h1v1h-1zM18,13h1v1h-1zM19,13h1v1h-1zM20,13h1v1h-1zM21,13h1v1h-1zM23,13h1v1h-1zM24,13h1v1h-1zM26,13h1v1h-1zM29,13h1v1h-1zM30,13h1v1h-1zM31,13h1v1h-1zM32,13h1v1h-1zM0,14h1v1h-1zM1,14h1v1h-1zM2,14h1v1h-1zM3,14h1v1h-1zM6,14h1v1h-1zM9,14h1v1h-1zM11,14h1v1h-1zM12,14h1v1h-1zM14,14h1v1h-1zM17,14h1v1h-1zM18,14h1v1h-1zM20,14h1v1h-1zM24,14h1v1h-1zM25,14h1v1h-1zM26,14h1v1h-1zM29,14h1v1h-1zM30,14h1v1h-1zM31,14h1v1h-1zM0,15h1v1h-1zM2,15h1v1h-1zM3,15h1v1h-1zM4,15h1v1h-1zM5,15h1v1h-1zM7,15h1v1h-1zM9,15h1v1h-1zM10,15h1v1h-1zM11,15h1v1h-1zM12,15h1v1h-1zM16,15h1v1h-1zM18,15h1v1h-1zM19,15h1v1h-1zM20,15h1v1h-1zM21,15h1v1h-1zM22,15h1v1h-1zM23,15h1v1h-1zM25,15h1v1h-1zM26,15h1v1h-1zM28,15h1v1h-1zM29,15h1v1h-1zM30,15h1v1h-1zM0,16h1v1h-1zM1,16h1v1h-1zM4,16h1v1h-1zM6,16h1v1h-1zM8,16h1v1h-1zM9,16h1v1h-1zM13,16h1v1h-1zM14,16h1v1h-1zM17,16h1v1h-1zM18,16h1v1h-1zM19,16h1v1h-1zM20,16h1v1h-1zM22,16h1v1h-1zM23,16h1v1h-1zM24,16h1v1h-1zM25,16h1v1h-1zM27,16h1v1h-1zM28,16h1v1h-1zM32,16h1v1h-1zM1,17h1v1h-1zM2,17h1v1h-1zM3,17h1v1h-1zM4,17h1v1h-1zM7,17h1v1h-1zM8,17h1v1h-1zM11,17h1v1h-1zM13,17h1v1h-1zM16,17h1v1h-1zM17,17h1v1h-1zM18,17h1v1h-1zM19,17h1v1h-1zM20,17h1v1h-1zM23,17h1v1h-1zM24,17h1v1h-1zM26,17h1v1h-1zM27,17h1v1h-1zM29,17h1v1h-1zM30,17h1v1h-1zM32,17h1v1h-1zM4,18h1v1h-1zM6,18h1v1h-1zM9,18h1v1h-1zM10,18h1v1h-1zM11,18h1v1h-1zM13,18h1v1h-1zM14,18h1v1h-1zM15,18h1v1h-1zM16,18h1v1h-1zM17,18h1v1h-1zM20,18h1v1h-1zM22,18h1v1h-1zM24,18h1v1h-1zM26,18h1v1h-1zM27,18h1v1h-1zM28,18h1v1h-1zM30,18h1v1h-1zM31,18h1v1h-1zM0,19h1v1h-1zM3,19h1v1h-1zM4,19h1v1h-1zM5,19h1v1h-1zM11,19h1v1h-1zM13,19h1v1h-1zM14,19h1v1h-1zM16,19h1v1h-1zM17,19h1v1h-1zM18,19h1v1h-1zM21,19h1v1h-1zM23,19h1v1h-1zM24,19h1v1h-1zM25,19h1v1h-1zM27,19h1v1h-1zM28,19h1v1h-1zM29,19h1v1h-1zM30,19h1v1h-1zM31,19h1v1h-1zM1,20h1v1h-1zM2,20h1v1h-1zM4,20h1v1h-1zM6,20h1v1h-1zM8,20h1v1h-1zM9,20h1v1h-1zM10,20h1v1h-1zM12,20h1v1h-1zM16,20h1v1h-1zM19,20h1v1h-1zM22,20h1v1h-1zM24,20h1v1h-1zM27,20h1v1h-1zM28,20h1v1h-1zM29,20h1v1h-1zM31,20h1v1h-1zM32,20h1v1h-1zM0,21h1v1h-1zM1,21h1v1h-1zM3,21h1v1h-1zM7,21h1v1h-1zM8,21h1v1h-1zM10,21h1v1h-1zM12,21h1v1h-1zM14,21h1v1h-1zM15,21h1v1h-1zM17,21h1v1h-1zM18,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM21,21h1v1h-1zM23,21h1v1h-1zM26,21h1v1h-1zM27,21h1v1h-1zM32,21h1v1h-1zM0,22h1v1h-1zM2,22h1v1h-1zM4,22h1v1h-1zM6,22h1v1h-1zM8,22h1v1h-1zM10,22h1v1h-1zM12,22h1v1h-1zM13,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM16,22h1v1h-1zM17,22h1v1h-1zM22,22h1v1h-1zM25,22h1v1h-1zM27,22h1v1h-1zM29,22h1v1h-1zM30,22h1v1h-1zM31,22h1v1h-1zM0,23h1v1h-1zM8,23h1v1h-1zM11,23h1v1h-1zM13,23h1v1h-1zM14,23h1v1h-1zM15,23h1v1h-1zM18,23h1v1h-1zM21,23h1v1h-1zM22,23h1v1h-1zM24,23h1v1h-1zM25,23h1v1h-1zM29,23h1v1h-1zM30,23h1v1h-1zM32,23h1v1h-1zM0,24h1v1h-1zM2,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM8,24h1v1h-1zM10,24h1v1h-1zM12,24h1v1h-1zM13,24h1v1h-1zM15,24h1v1h-1zM17,24h1v1h-1zM23,24h1v1h-1zM24,24h1v1h-1zM25,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM28,24h1v1h-1zM31,24h1v1h-1zM8,25h1v1h-1zM9,25h1v1h-1zM14,25h1v1h-1zM18,25h1v1h-1zM19,25h1v1h-1zM20,25h1v1h-1zM21,25h1v1h-1zM24,25h1v1h-1zM28,25h1v1h-1zM30,25h1v1h-1zM32,25h1v1h-1zM0,26h1v1h-1zM1,26h1v1h-1zM2,26h1v1h-1zM3,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM10,26h1v1h-1zM11,26h1v1h-1zM14,26h1v1h-1zM15,26h1v1h-1zM16,26h1v1h-1zM18,26h1v1h-1zM20,26h1v1h-1zM22,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM26,26h1v1h-1zM28,26h1v1h-1zM30,26h1v1h-1zM0,27h1v1h-1zM6,27h1v1h-1zM8,27h1v1h-1zM12,27h1v1h-1zM13,27h1v1h-1zM14,27h1v1h-1zM16,27h1v1h-1zM19,27h1v1h-1zM20,27h1v1h-1zM21,27h1v1h-1zM22,27h1v1h-1zM23,27h1v1h-1zM24,27h1v1h-1zM28,27h1v1h-1zM29,27h1v1h-1zM30,27h1v1h-1zM31,27h1v1h-1zM0,28h1v1h-1zM2,28h1v1h-1zM3,28h1v1h-1zM4,28h1v1h-1zM6,28h1v1h-1zM8,28h1v1h-1zM9,28h1v1h-1zM11,28h1v1h-1zM12,28h1v1h-1zM13,28h1v1h-1zM14,28h1v1h-1zM18,28h1v1h-1zM20,28h1v1h-1zM22,28h1v1h-1zM24,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1zM29,28h1v1h-1zM31,28h1v1h-1zM0,29h1v1h-1zM2,29h1v1h-1zM3,29h1v1h-1zM4,29h1v1h-1zM6,29h1v1h-1zM8,29h1v1h-1zM10,29h1v1h-1zM15,29h1v1h-1zM16,29h1v1h-1zM17,29h1v1h-1zM19,29h1v1h-1zM20,29h1v1h-1zM24,29h1v1h-1zM25,29h1v1h-1zM28,29h1v1h-1zM29,29h1v1h-1zM31,29h1v1h-1zM32,29h1v1h-1zM0,30h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM6,30h1v1h-1zM8,30h1v1h-1zM14,30h1v1h-1zM18,30h1v1h-1zM20,30h1v1h-1zM22,30h1v1h-1zM23,30h1v1h-1zM24,30h1v1h-1zM26,30h1v1h-1zM27,30h1v1h-1zM30,30h1v1h-1zM0,31h1v1h-1zM6,31h1v1h-1zM10,31h1v1h-1zM12,31h1v1h-1zM13,31h1v1h-1zM16,31h1v1h-1zM21,31h1v1h-1zM25,31h1v1h-1zM26,31h1v1h-1zM28,31h1v1h-1zM29,31h1v1h-1zM30,31h1v1h-1zM0,32h1v1h-1zM1,32h1v1h-1zM2,32h1v1h-1zM3,32h1v1h-1zM4,32h1v1h-1zM5,32h1v1h-1zM6,32h1v1h-1zM8,32h1v1h-1zM9,32h1v1h-1zM10,32h1v1h-1zM11,32h1v1h-1zM12,32h1v1h-1zM14,32h1v1h-1zM17,32h1v1h-1zM22,32h1v1h-1zM23,32h1v1h-1zM24,32h1v1h-1zM25,32h1v1h-1zM27,32h1v1h-1zM31,32h1v1h-1z" fill="#0F1C24"/></svg><figcaption>Scan to open this page on your phone</figcaption></figure>
     </header>
 
+    <div class="scope">
+      <button class="toggle" id="nt-toggle" type="button" aria-pressed="false"><span class="sw" aria-hidden="true"></span>Include non-technical roles</button>
+      <p id="scope-note">Showing technical roles only</p>
+    </div>
+
     <section class="summary" aria-label="Summary">
-      <div class="cobox"><span class="n" id="h-cos">0</span><div class="txt"><span class="l">companies hiring for technical AI roles</span><span class="s" id="h-cos-sub">Ranging from AI-native firms to MNCs to startups</span></div></div>
-      <div class="stats">
-        <div class="stat"><span class="n" id="s-sg">0</span><span class="l">Technical roles based in Singapore</span><span class="s" id="s-sg-sub"></span></div>
-        <div class="stat"><span class="n" id="s-remote">0</span><span class="l">Remote roles available</span><span class="s" id="s-remote-sub"></span></div>
+      <div class="cobox"><span class="n" id="h-cos">0</span><div class="txt"><span class="l" id="h-cos-l">companies hiring for technical AI roles</span><span class="s" id="h-cos-sub">Ranging from AI-native firms to MNCs to startups</span></div></div>
+      <div class="stats" id="stats">
+        <div class="stat"><span class="n" id="s-1">0</span><span class="l" id="s-1-l"></span><span class="s" id="s-1-sub"></span></div>
+        <div class="stat"><span class="n" id="s-2">0</span><span class="l" id="s-2-l"></span><span class="s" id="s-2-sub"></span></div>
+        <div class="stat total" id="s-3-box" hidden><span class="n" id="s-3">0</span><span class="l" id="s-3-l"></span><span class="s" id="s-3-sub"></span></div>
       </div>
     </section>
 
@@ -225,53 +247,74 @@ footer p{margin:0}
     "Machine Learning & Data":"ML, algorithm and LLM engineers, data scientists and data engineers",
     "Research":"Research scientists, research engineers and research interns",
     "Software & Hardware Engineering":"Backend, frontend, full-stack, mobile, test and hardware engineers",
-    "Solutions & Support Engineering":"Solutions architects, field, sales and support engineers"};
-  var CATS=(D.categories||[]).slice().sort(function(a,b){return a.localeCompare(b)});
-  var BYSLUG={}; CATS.forEach(function(k){BYSLUG[slug(k)]=k});
-  var state={q:"", f:"all", ct:"all", open:{}};
+    "Solutions & Support Engineering":"Solutions architects, field, sales and support engineers",
+    "Non-technical":"Sales, marketing, product, design, operations and corporate roles"};
+  var NTC=D.nontech_category||"Non-technical";
+  var TECH=(D.categories||[]).slice().sort(function(a,b){return a.localeCompare(b)});
+  var CATS=TECH.slice();
+  var BYSLUG={}; TECH.concat([NTC]).forEach(function(k){BYSLUG[slug(k)]=k});
+  var state={q:"", f:"all", ct:"all", open:{}, nt:false};
+  try{state.nt=localStorage.getItem("cbais-nontech")==="1"}catch(e){}
+  function isNT(r){return r.cat===NTC}
+  function vis(c){return c.roles.filter(function(r){return state.nt||!isNT(r)})}
+  function plural(n,one,many){return n+" "+(n===1?one:many)}
 
   // Fill shared text
   document.querySelectorAll(".asof").forEach(function(e){e.textContent=D.as_of||"–"});
   document.querySelectorAll(".next").forEach(function(e){e.textContent=D.next_refresh||"–"});
 
-  // Home: stats
-  var sg=0, rem=0, sgCos={}, remCos={};
-  C.forEach(function(c){c.roles.forEach(function(r){if(r.location==="Remote"){rem++;remCos[c.name]=1}else{sg++;sgCos[c.name]=1}})});
-  var nsg=Object.keys(sgCos).length, nrem=Object.keys(remCos).length;
-  var nsgOnly=C.filter(function(c){return c.roles.some(function(r){return r.location!=="Remote"})}).length, nremOnly=C.length-nsgOnly;
-  $("h-cos").textContent=C.length;
-  $("h-cos-sub").textContent=nsgOnly+" hiring in Singapore and "+nremOnly+" hiring remotely, ranging from AI-native firms to MNCs to startups";
-  $("s-sg").textContent=sg; $("s-remote").textContent=rem;
-  $("s-sg-sub").textContent="across "+CATS.length+" role types";
-  $("s-remote-sub").textContent="at "+nrem+" compan"+(nrem===1?"y":"ies")+", open to candidates in Singapore";
-
-  // Home: role types
-  var stats=CATS.map(function(k){var n=0,cs=0;C.forEach(function(c){var m=c.roles.filter(function(r){return r.cat===k}).length;n+=m;if(m)cs++;});return {k:k,n:n,cs:cs}});
-  var max=Math.max.apply(null,stats.map(function(s){return s.n}).concat([1]));
-  $("types").innerHTML=stats.map(function(s){
-    return '<a class="type" href="#'+slug(s.k)+'">'+
-      '<span class="row1"><span class="nm">'+esc(s.k)+'</span><span class="ct">'+s.n+'</span></span>'+
-      '<span class="lbl">roles open</span>'+
-      '<span class="eg"><span class="egl">e.g.</span>'+((D.examples||{})[s.k]||[]).map(function(x){return '<span class="tag">'+esc(x)+'</span>'}).join("")+'</span>'+
-      '<span class="go">View roles &rarr;</span></a>';
-  }).join("");
-
-  // Company types, A-Z; companies A-Z within each type
   var TYPES=(D.company_types||[]).slice().sort(function(a,b){return a.localeCompare(b)});
   function byName(a,b){return a.name.localeCompare(b.name,undefined,{sensitivity:"base"})}
   TYPES.forEach(function(ty){var o=document.createElement("option");o.value=ty;o.textContent=ty;$("ctype").appendChild(o)});
-  function groupHead(name,n,unit){return '<div class="ghead"><h3>'+esc(name)+'</h3><span>'+n+' '+unit+'</span></div>'}
-
-  // Home: company list grouped by type, with a company type filter
   TYPES.forEach(function(ty){var o=document.createElement("option");o.value=ty;o.textContent=ty;$("hctype").appendChild(o)});
+  function groupHead(name,n,unit){return '<div class="ghead"><h3>'+esc(name)+'</h3><span>'+n+' '+unit+'</span></div>'}
+  function setStat(i,n,l,sub){$("s-"+i).textContent=n;$("s-"+i+"-l").textContent=l;$("s-"+i+"-sub").textContent=sub}
+
+  function renderHome(){
+    CATS=state.nt?TECH.concat([NTC]):TECH.slice();
+    var CS=C.filter(function(c){return vis(c).length});
+    var tsg=0,trem=0,nsg=0,nrem=0,remCos={},ntCos={};
+    CS.forEach(function(c){vis(c).forEach(function(r){var rm=r.location==="Remote";
+      if(isNT(r)){if(rm)nrem++;else nsg++;ntCos[c.name]=1}else{if(rm){trem++;remCos[c.name]=1}else tsg++}})});
+    var withSG=CS.filter(function(c){return vis(c).some(function(r){return r.location!=="Remote"})}).length;
+    $("h-cos").textContent=CS.length;
+    $("h-cos-l").textContent=state.nt?"companies hiring for AI roles, technical and non-technical":"companies hiring for technical AI roles";
+    $("h-cos-sub").textContent=withSG+" hiring in Singapore and "+(CS.length-withSG)+" hiring remotely, ranging from AI-native firms to MNCs to startups";
+    $("stats").classList.toggle("three",state.nt); $("s-3-box").hidden=!state.nt;
+    var nrc=Object.keys(remCos).length;
+    if(state.nt){
+      setStat(1,tsg+trem,"Technical roles",tsg+" in Singapore · "+trem+" remote");
+      setStat(2,nsg+nrem,"Non-technical roles",nsg+" in Singapore · "+nrem+" remote, at "+plural(Object.keys(ntCos).length,"company","companies"));
+      setStat(3,tsg+trem+nsg+nrem,"Total jobs","Technical and non-technical roles combined");
+    } else {
+      setStat(1,tsg,"Technical roles based in Singapore","across "+TECH.length+" role types");
+      setStat(2,trem,"Remote roles available","at "+plural(nrc,"company","companies")+", open to candidates in Singapore");
+    }
+    $("nt-toggle").setAttribute("aria-pressed",state.nt?"true":"false");
+    $("lede").textContent=state.nt?"Technical and non-technical roles open now at AI companies hiring in Singapore.":"Technical AI roles open now at companies hiring in Singapore.";
+    $("scope-note").textContent=state.nt?"Showing technical and non-technical roles":"Showing technical roles only";
+    $("types").innerHTML=CATS.map(function(k){var n=0;C.forEach(function(c){n+=c.roles.filter(function(r){return r.cat===k}).length});
+      return '<a class="type" href="#'+slug(k)+'">'+
+        '<span class="row1"><span class="nm">'+esc(k)+'</span><span class="ct">'+n+'</span></span>'+
+        '<span class="lbl">roles open</span>'+
+        '<span class="eg"><span class="egl">e.g.</span>'+((D.examples||{})[k]||[]).map(function(x){return '<span class="tag">'+esc(x)+'</span>'}).join("")+'</span>'+
+        '<span class="go">View roles &rarr;</span></a>';
+    }).join("");
+    renderCos();
+  }
+
+  // Home: company list with a company type filter
   function renderCos(){ var sel=$("hctype").value;
-    var list=C.filter(function(c){return sel==="all"||c.type===sel}).sort(byName);
+    var list=C.filter(function(c){return vis(c).length&&(sel==="all"||c.type===sel)}).sort(byName);
     $("co-n").textContent=list.length+" compan"+(list.length===1?"y":"ies")+(sel==="all"?", A to Z":" in "+sel);
     $("cos").innerHTML='<div class="cogrid">'+list.map(function(c){
       return '<a href="'+esc(c.careers_url)+'" target="_blank" rel="noopener"><span>'+esc(c.name)+'</span></a>';
     }).join("")+'</div>';
   }
-  $("hctype").addEventListener("change",renderCos); renderCos();
+  $("hctype").addEventListener("change",renderCos);
+  $("nt-toggle").addEventListener("click",function(){state.nt=!state.nt;
+    try{localStorage.setItem("cbais-nontech",state.nt?"1":"0")}catch(e){}
+    renderHome();});
 
   // Type view
   function renderType(k){
@@ -311,6 +354,8 @@ footer p{margin:0}
 
   function route(){
     var k=BYSLUG[(location.hash||"").replace(/^#/,"")];
+    if(k===NTC&&!state.nt){state.nt=true;try{localStorage.setItem("cbais-nontech","1")}catch(e){}}
+    renderHome();
     $("home").hidden=!!k; $("typeview").hidden=!k;
     if(k){state.q="";$("q").value="";state.f="all";state.ct="all";$("ctype").value="all";state.open={};
       document.querySelectorAll(".chip").forEach(function(x){x.setAttribute("aria-pressed",x.getAttribute("data-f")==="all"?"true":"false")});
@@ -334,3 +379,5 @@ footer p{margin:0}
 </script>
 </body>
 </html>
+
+</body></html>
