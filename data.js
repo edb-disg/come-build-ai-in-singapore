@@ -1,8 +1,8 @@
 // Dashboard data. Edit this file to update roles; the page reads it on load.
 window.DASHBOARD_DATA = {
- "as_of": "28 Dec 2026",
+ "as_of": "30 Dec 2026",
  "next_refresh": "Mon 4 Jan 2027",
- "rule": "Roles open to people based in Singapore are listed first. Where a company has none, its remote roles are listed instead.",
+ "rule": "Roles open to people based in Singapore are listed first. Where a company has none, its remote roles are listed instead. Companies stay listed when they have no open roles, with an empty roles list; the page marks them \"No open roles now\". as_of is the date of the latest update.",
  "companies": [
   {
    "name": "ADVANCE.AI",
@@ -1924,6 +1924,16 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
+   "name": "Baseten",
+   "careers_url": "https://www.baseten.co/careers/",
+   "segment": "AI inference platform",
+   "hq": "San Francisco",
+   "singapore_office": false,
+   "type": "AI cloud & inference",
+   "verified": "2026-12-30",
+   "roles": []
+  },
+  {
    "name": "Binance",
    "type": "AI for finance & security",
    "careers_url": "https://www.binance.com/en/careers",
@@ -2898,6 +2908,16 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
+   "name": "Genspark",
+   "careers_url": "https://www.genspark.ai/careers",
+   "segment": "AI agents",
+   "hq": "Palo Alto",
+   "singapore_office": true,
+   "type": "AI agents & search",
+   "verified": "2026-12-30",
+   "roles": []
+  },
+  {
    "name": "Google Cloud",
    "type": "AI cloud & inference",
    "careers_url": "https://www.google.com/about/careers/applications/jobs/results/?location=Singapore",
@@ -3185,6 +3205,16 @@ window.DASHBOARD_DATA = {
      "cat": "Machine Learning & Data"
     }
    ]
+  },
+  {
+   "name": "Groq",
+   "type": "AI compute & chips",
+   "careers_url": "https://jobs.gem.com/groq",
+   "segment": "AI inference chips",
+   "hq": "Mountain View",
+   "singapore_office": false,
+   "verified": "2026-12-30",
+   "roles": []
   },
   {
    "name": "Harvey",
@@ -5140,6 +5170,26 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
+   "name": "Patsnap",
+   "type": "AI for science, health & industry",
+   "careers_url": "https://careers.patsnap.com/",
+   "segment": "AI for R&D / IP",
+   "hq": "Singapore",
+   "singapore_office": true,
+   "verified": "2026-12-30",
+   "roles": []
+  },
+  {
+   "name": "Perplexity",
+   "careers_url": "https://www.perplexity.ai/hub/careers",
+   "segment": "AI search",
+   "hq": "San Francisco",
+   "singapore_office": false,
+   "type": "AI agents & search",
+   "verified": "2026-12-30",
+   "roles": []
+  },
+  {
    "name": "PhysicsX",
    "type": "AI for science, health & industry",
    "careers_url": "https://job-boards.eu.greenhouse.io/physicsx",
@@ -5271,6 +5321,16 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
+   "name": "Qdrant",
+   "type": "Enterprise AI & data platforms",
+   "careers_url": "https://jobs.ashbyhq.com/qdrant.tech",
+   "segment": "Vector database",
+   "hq": "Berlin",
+   "singapore_office": false,
+   "verified": "2026-12-30",
+   "roles": []
+  },
+  {
    "name": "Razer",
    "type": "Consumer & e-commerce AI",
    "careers_url": "https://careers.razer.com/",
@@ -5310,6 +5370,16 @@ window.DASHBOARD_DATA = {
      "cat": "Applied AI & Deployment"
     }
    ]
+  },
+  {
+   "name": "Replit",
+   "careers_url": "https://replit.com/careers",
+   "segment": "AI app building",
+   "hq": "San Francisco",
+   "singapore_office": true,
+   "type": "AI coding tools",
+   "verified": "2026-12-30",
+   "roles": []
   },
   {
    "name": "Rogo",
@@ -6554,7 +6624,7 @@ window.DASHBOARD_DATA = {
    ]
   }
  ],
- "sources": "Roles counted from each company's official careers listing filtered to Singapore on 28 Dec 2026. EDB key accounts marked 'Checked' come from the daily key-account hiring tracker. Carousell and Unravel Carbon were re-checked on 30 Dec 2026, and seven companies no longer listing Singapore roles were removed.",
+ "sources": "Roles counted from each company's official careers listing filtered to Singapore on 28 Dec 2026. EDB key accounts marked 'Checked' come from the daily key-account hiring tracker. Nine companies were re-checked on 30 Dec 2026; seven of them had no open roles for people based in Singapore.",
  "categories": [
   "Applied AI & Deployment",
   "Infrastructure & Security",
