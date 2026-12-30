@@ -3716,7 +3716,7 @@ window.DASHBOARD_DATA = {
     {
      "title": "Senior Legal Engineer - Singapore",
      "location": "Singapore",
-     "cat": "Solutions & Support Engineering"
+     "cat": "Non-technical"
     },
     {
      "title": "Deal Desk Manager",
